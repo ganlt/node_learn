@@ -17,6 +17,6 @@
     "url": "https://github.com/jinshuilinxi/koa_learn.git"
   },
   "dependencies": {
-    "koa": "2.0.0"
+    "koa": "3.3.1"
   }
 }
